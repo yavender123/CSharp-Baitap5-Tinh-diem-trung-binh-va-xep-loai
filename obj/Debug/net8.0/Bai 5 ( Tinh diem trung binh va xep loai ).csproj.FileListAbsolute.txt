@@ -1,0 +1,14 @@
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\bin\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).exe
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\bin\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).deps.json
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\bin\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).runtimeconfig.json
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\bin\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).dll
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\bin\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).pdb
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).GeneratedMSBuildEditorConfig.editorconfig
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).AssemblyInfoInputs.cache
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).AssemblyInfo.cs
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).csproj.CoreCompileInputs.cache
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).dll
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\refint\Bai 5 ( Tinh diem trung binh va xep loai ).dll
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).pdb
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\Bai 5 ( Tinh diem trung binh va xep loai ).genruntimeconfig.cache
+D:\Code Visual Studio Code\Bai 5 ( Tinh diem trung binh va xep loai )\obj\Debug\net8.0\ref\Bai 5 ( Tinh diem trung binh va xep loai ).dll
